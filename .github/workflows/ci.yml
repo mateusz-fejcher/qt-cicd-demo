@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 env:
-  IMAGE: ghcr.io/mateusz-fejcher7/qt-cicd-demo/qt-ci
+  IMAGE: ghcr.io/mateusz-fejcher/qt-cicd-demo/qt-ci
 
 jobs:
   # Make sure the image for this commit's ci-docker/ exists on GHCR

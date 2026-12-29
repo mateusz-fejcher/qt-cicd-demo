@@ -28,7 +28,7 @@ FROM ${UBUNTU_IMAGE}
 ARG QT_VERSION
 
 # "source" links the GHCR package to the repo, so CI can pull it with GITHUB_TOKEN
-LABEL org.opencontainers.image.source="https://github.com/mateusz-fejcher7/qt-cicd-demo" \
+LABEL org.opencontainers.image.source="https://github.com/mateusz-fejcher/qt-cicd-demo" \
       org.opencontainers.image.description="Ubuntu 24.04 with prebuilt Qt ${QT_VERSION} for CI builds" \
       org.opencontainers.image.licenses="LGPL-3.0-only AND GPL-3.0-only WITH Qt-GPL-exception-1.0"
 
